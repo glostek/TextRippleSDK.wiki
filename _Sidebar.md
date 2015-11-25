@@ -1,3 +1,1 @@
-Link 1
-Link 2
-Link 3
+[[my internal link|get-started]]
