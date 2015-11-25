@@ -1,4 +1,4 @@
-##members()
+#members()
 
 ####Details
 This action allows you to retrieve a full list of active text club members. The date parameters allow you to specify a timeframe that corresponds to your customers' opt-in date.
