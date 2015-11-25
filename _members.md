@@ -25,6 +25,11 @@ This action allows you to retrieve a full list of active text club members. The 
     Can only be used if beg is a valid date or empty string.
     If this parameter is not set, it will default to the current date.
 
+####Example Request
+We don't recommend using GET requests, but this is what it would look like.
+
+    https://cid:sec@gateway.textripple.com/api-v3/?act=members&key=mykeyword
+
 ####Response
 The response is returned as JSON string.
 
@@ -64,7 +69,3 @@ The response is returned as JSON string.
             "anniversary":null
         }]
     }
-
-####Example
-We don't recommend GET, but this is what it would look like.
-    https://cid:sec@gateway.textripple.com/api-v3/?act=members&key=mykeyword
