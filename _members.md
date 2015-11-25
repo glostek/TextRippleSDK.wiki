@@ -8,7 +8,6 @@ This action allows you to retrieve a full list of active text club members. The 
 #####act
     String [Required]
     The action you are performing.
-    Should be set to "members".
 
 #####key
     String [Required]
