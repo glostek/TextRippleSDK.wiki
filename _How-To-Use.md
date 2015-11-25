@@ -7,6 +7,6 @@ Examples: throughout this documentation example requests are in the form of a GE
 What URL to use for your calls and how to authenticate those calls
 * [[Authentication and URL|_Authentication]]
 
-Available actions
+Available requests (actions)
 * [[members()|_members]]
 * [[phoneinfo()|_phoneinfo]]
