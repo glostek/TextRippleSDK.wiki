@@ -14,6 +14,6 @@ Within Text Ripple keywords are one word (no spaces) consisting of only letters 
 
 
 ####I have a list of phone numbers, can I start sending them text messages?
-No!!! You cannot legally send messages to customers without expressed written consent. You may send messages to those customers that have already opted-in. Further on you will learn how to retrieve those customers.
+No!!! You cannot legally send messages to customers without expressed written consent. You may send messages to those customers that have already opted-in. The API provides a couple of methods/actions to retrieve your customers and their information.
 
 If you do have written consent from a customer, their number must be submitted (opted-in) the very same day or it should be voided. We additionally implement a double opt-in procedure. When your software notifies the customer to join, that customer must reply in a text message the word "yes" to confirm their enrollment. As a safeguard, you will not be able to send text messages to customers that do not confirm.
