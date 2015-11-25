@@ -1,4 +1,4 @@
-#Getting Started
+#What to Know
 
 It is important to understand a couple of definitions and rules around text messaging before you delve into the API or code. Please know the following well.
 
