@@ -20,6 +20,7 @@ Below is a list of the possible codes and what they mean.
 
 ####Examples
 A response from a successful request
+
     {
         "status":"success",
         "code":"200",
@@ -28,6 +29,7 @@ A response from a successful request
     }
 
 A response from a bad or unauthorized request
+
     {
         "status":"error",
         "code":"401",
