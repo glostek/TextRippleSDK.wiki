@@ -6,16 +6,16 @@ This action allows you to retrieve a full list of active text club members. The 
 ####Request Parameters
 
 #####key
-    String | Required
+    String [Required]
     Keyword that identifies the group you are retrieving
 
 #####beg
-    Date | Optional
+    Date [Optional]
     Beginning date of range. Accepted format is YYYY-MM-DD. 
     If this parameter is not set, it will default to the earliest available record.
 
 ######end
-    Date | Optional
+    Date [Optional]
     Ending date. Accepted format is YYYY-MM-DD. 
     Can only be used if beg is a valid date or empty string.
     If this parameter is not set, it will default to the current date.
