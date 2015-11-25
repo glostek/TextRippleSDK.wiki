@@ -2,11 +2,14 @@
 
 It is important to understand a couple of definitions and rules around text messaging before you delve into the API or code. Please know the following well.
 
+
 ####What is a short code?
 An SMS short code is a 5-6 digit phone number that is used by businesses to opt-in consumers to their SMS programs, and then used to send text message coupons, offers, promotions, etc. to those customers that had previously opted-in.
 
+
 ####What is a keyword?
 An SMS keyword is the word or phrase sent in the body of the message to the short code that identifies what program or business the customer is attempting to opt-in to. Within Text Ripple keywords act as a grouping mechanism and can be synonymous with the term text club.
+
 
 ####I have a list of phone numbers, can I start sending them text messages?
 No!!! You cannot legally send messages to customers without expressed written consent. You may send messages to those customers that have already opted-in. Further on you will learn how to retrieve those customers.
