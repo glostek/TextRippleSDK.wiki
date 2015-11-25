@@ -9,7 +9,7 @@ This action allows you to retrieve a full list of active text club members. The 
     String | Required
     Keyword that identifies the group you are retrieving
 
-#####beg:Date
+#####beg
     Date | Optional
     Beginning date of range. Accepted format is YYYY-MM-DD. 
     If this parameter is not set, it will default to the earliest available record.
@@ -20,7 +20,8 @@ This action allows you to retrieve a full list of active text club members. The 
     Can only be used if beg is a valid date or empty string.
     If this parameter is not set, it will default to the current date.
 
-####Response (json)
+####Response
+The response is returned as JSON string.
 
     {
         "status":"success",
