@@ -1,1 +1,1 @@
-[[my internal link|get-started]]
+[[my internal link|Getting-Started]]
