@@ -7,7 +7,7 @@ This action allows you to retrieve a full list of active text club members. The 
 
 #####key
     String [Required]
-    Keyword that identifies the group you are retrieving
+    Your account keyword.
 
 #####beg
     Date [Optional]
