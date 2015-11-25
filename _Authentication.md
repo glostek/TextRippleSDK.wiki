@@ -4,6 +4,3 @@ All requests require HTTP Authentication in the form of 'username:password'. The
 #### URL
 The destination URL for all requests is at https://gateway.textripple.com/api-v3/.
 
-#### Adding Credentials to GET Request Example:
-<https://cid:sec@gateway.textripple.com/api-v3/>
-
