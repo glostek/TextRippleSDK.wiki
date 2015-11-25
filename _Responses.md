@@ -8,7 +8,7 @@ __code__ will match the basic HTTP response codes.
 
 __description__ will match the basic HTTP response codes description.
 
-Below is a list of the possible codes and what they mean.
+Below is a list of the possible codes and their descriptions.
 
 200 = Ok  
 400 = Bad Request  
