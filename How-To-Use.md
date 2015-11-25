@@ -1,1 +1,1 @@
-[[Authentication](Authentication)]
+[[Authentication|_Authentication]]
