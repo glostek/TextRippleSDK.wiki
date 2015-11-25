@@ -4,5 +4,6 @@
 * __[[How To Use|_How-To-Use]]__
     * [[Authentication and URL|_Authentication]]  
     * [[Responses|_Responses]]  
-    * [[members()|_members]]  
-    * [[phoneinfo()|_phoneinfo]]  
+    * [[Requests|_Requests]] 
+        * [[members()|_members]]  
+        * [[phoneinfo()|_phoneinfo]]  
