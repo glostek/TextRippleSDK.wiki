@@ -1,7 +1,7 @@
 ##phoneinfo()
 
 ####Details
-This action allows you to retrieve demographic information from a single phone number.
+This action allows you to retrieve demographic information from a single active text club member.
 
 ####Request Parameters
 
