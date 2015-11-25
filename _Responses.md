@@ -1,10 +1,14 @@
 #Responses
 
-All responses are in the form of a JSON string. Within each returned JSON, two parameters will always exist: __status__ and __code__. 
+All responses are in the form of a JSON string. Within each returned JSON, three parameters will always exist: __status__,  __code__, and __description__. 
 
 __status__ will either be success or error.
 
-__code__ will match the basic HTTP response codes. Below is a list of the possible codes and what they mean.
+__code__ will match the basic HTTP response codes. 
+
+__description__ will match the basic HTTP response codes description.
+
+Below is a list of the possible codes and what they mean.
 
 200 = Ok  
 400 = Bad Request  
@@ -12,4 +16,21 @@ __code__ will match the basic HTTP response codes. Below is a list of the possib
 403 = Forbidden  
 404 = Not Found  
 405 = Method Not Allowed  
-500 = Internal Server Error  
+500 = Internal Server Error
+
+####Examples
+A response from a successful request
+    {
+        "status":"success",
+        "code":"200",
+        "description":"Ok",
+        ...
+    }
+
+A response from a bad or unauthorized request
+    {
+        "status":"error",
+        "code":"401",
+        "description":"Unauthorized",
+        ...
+    }
