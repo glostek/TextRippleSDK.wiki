@@ -27,7 +27,7 @@ This action allows you to retrieve a full list of active text club members. The 
 ####Example Request
 We don't recommend using GET requests, but this is what it would look like.
 
-    https://cid:sec@gateway.textripple.com/api-v3/?act=members&key=mykeyword
+    https://cid:sec@gateway.textripple.com/api-v3/?act=members&key=mykeyword&beg=2015-03-01
 
 ####Response
 The response is returned as JSON string.
