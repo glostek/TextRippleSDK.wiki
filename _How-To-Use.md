@@ -1,4 +1,4 @@
-##How To Use
+#How To Use
 
 Please use the links on this page to learn how to use the available actions for the API. 
 
