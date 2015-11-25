@@ -1,6 +1,10 @@
 #Responses
 
-All responses are in the form of a JSON string. However, within each returned JSON, a status code is returned. Below are the possible codes that could be returned.
+All responses are in the form of a JSON string. Within each returned JSON, two parameters will always exist: __status__ and __code__. 
+
+__status__ will either be success or error.
+
+__code__ will match the basic HTTP response codes. Below is a list of the possible codes and what they mean.
 
 200 = Ok  
 400 = Bad Request  
