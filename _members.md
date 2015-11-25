@@ -1,7 +1,7 @@
 ##members()
 
 ####Details
-This action allows you to retrieve a full list of active text club members. The date parameters allow you to specify a timeframe that corresponds to your customer's opt-in date.
+This action allows you to retrieve a full list of active text club members. The date parameters allow you to specify a timeframe that corresponds to your customers' opt-in date.
 
 ####Request Parameters
 
@@ -64,3 +64,7 @@ The response is returned as JSON string.
             "anniversary":null
         }]
     }
+
+####Example
+We don't recommend GET, but this is what it would look like.
+    https://cid:sec@gateway.textripple.com/api-v3/?act=members&key=mykeyword
