@@ -5,6 +5,10 @@ This action allows you to retrieve demographic information from a single active 
 
 ####Request Parameters
 
+#####act
+    String [Required]
+    The action you are performing.
+
 #####key
     String [Required]
     Your account keyword.
@@ -12,6 +16,11 @@ This action allows you to retrieve demographic information from a single active 
 #####phn
     String [Required]
     10 digit customer phone number.
+
+####Example Request
+We don't recommend using GET requests, but this is what it would look like.
+
+    https://cid:sec@gateway.textripple.com/api-v3/?act=phoneinfo&key=mykeyword&phn=8885550001
 
 ####Response
 The response is returned as JSON string.
