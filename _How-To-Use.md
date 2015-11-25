@@ -8,7 +8,7 @@ What URL to use for your calls and how to authenticate those calls
 * [[Authentication and URL|_Authentication]]
 
 Responses
-* [[Learn about responses|_Responses]]
+* [[Responses|_Responses]]
 
 Available requests (actions)
 * [[members()|_members]]
