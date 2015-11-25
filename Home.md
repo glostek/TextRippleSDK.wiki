@@ -1,6 +1,6 @@
 #Text Ripple
 
-####Who is Text Ripple
+####Who is Text Ripple?
 We are a text communication company focused on direct marketing.
 
 ####What can our API do?
