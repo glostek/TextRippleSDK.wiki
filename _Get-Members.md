@@ -1,22 +1,22 @@
-###members()
+##members()
 
-#####Details
+####Details
 This action allows you to retrieve a full list of active text club members.
 
-#####Request Parameters
+####Request Parameters
 
-######key
+#####key
     <span style="color:#F00;">Keyword that identifies the group you are retrieving.</span>
 
     {{font color|red|yellow|This text is different}}
 
-######beg
+#####beg
     Beginning date. Accepted format is YYYY-MM-DD.
 
 ######beg
     Ending date. Accepted format is YYYY-MM-DD.
 
-#####Response (json)
+####Response (json)
 
     {
         "status":"success",
