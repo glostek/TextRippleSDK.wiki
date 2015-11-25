@@ -12,7 +12,7 @@ This action allows you to retrieve a full list of active text club members.
     Beginning date. Accepted format is YYYY-MM-DD.
 
 ######beg
-    Ending date. Accepted format is YYYY-MM-DD.
+    <span style="color:#F00;">Ending date. Accepted format is YYYY-MM-DD.</span>
 
 #####Response (json)
 
