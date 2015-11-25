@@ -7,7 +7,7 @@ This action allows you to retrieve demographic information from a single phone n
 
 #####key
     String [Required]
-    10 digit customer phone number.
+    Your account keyword.
 
 #####phn
     String [Required]
