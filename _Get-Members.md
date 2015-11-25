@@ -19,8 +19,8 @@ This action allows you to retrieve a full list of active text club members.
 {{sad}}
 
 #####Response (json)
-`
-    {
+
+    `{
         "status":"success",
         "code":"200",
         "description":"Ok",
@@ -40,5 +40,4 @@ This action allows you to retrieve a full list of active text club members.
             "dob":"1975-05-10",
             "anniversary":null
         }]
-    }
-`
+    }'
