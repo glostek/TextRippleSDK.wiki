@@ -1,18 +1,21 @@
 ##members()
 
 ####Details
-This action allows you to retrieve a full list of active text club members.
+This action allows you to retrieve a full list of active text club members. The date parameters allow you to specify a timeframe that corresponds to your customer's opt-in date.
 
 ####Request Parameters
 
 #####key:String
-    Keyword that identifies the group you are retrieving
+    (Required) Keyword that identifies the group you are retrieving
 
 #####beg:Date
-    (Optional) Beginning date. Accepted format is YYYY-MM-DD.
+    (Optional) Beginning date of range. Accepted format is YYYY-MM-DD. 
+    If this parameter is not set, it will default to the earliest available record.
 
 ######end:Date
-    (Optional) Ending date. Accepted format is YYYY-MM-DD. Can only be used if beg is a valid date or empty string
+    (Optional) Ending date. Accepted format is YYYY-MM-DD. 
+    Can only be used if beg is a valid date or empty string.
+    If this parameter is not set, it will default to the current date.
 
 ####Response (json)
 
