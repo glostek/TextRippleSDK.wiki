@@ -1,2 +1,8 @@
 ![Text Ripple](https://www.textripple.com/img/tr-github-logo.png)
-Welcome to the TextRippleSDK wiki!
+
+##Who is Text Ripple
+We are a text communication company focused on direct marketing.
+
+##What can our API be used for?
+The API 
+
