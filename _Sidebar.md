@@ -3,6 +3,7 @@
 * __[[How To Use|_How-To-Use]]__
     * [[Authentication and URL|_Authentication]]  
     * [[Responses|_Responses]]  
-    * [[Requests|_Requests]] 
+    * [[Requests|_Requests]]
+        * [[optin()|_optin]]   
         * [[members()|_members]]  
         * [[phoneinfo()|_phoneinfo]]  
