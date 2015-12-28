@@ -1,9 +1,9 @@
 #optin()
 
 ####Details
-The optin action sends a text message to a recipient's handset asking them to respond with the word YES to allow your software to send recurring text messages to them. No actions (send, phoneinfo, etc) may be performed on a phone number that has not responded YES and confirmed enrollment/permission.
+The optin action initiates the permission required for your software to be able to send text messages to a phone number. The optin action sends a one-time text message to a recipient's handset asking them to respond with the word YES to allow your software to send recurring text messages to them. No actions (send, phoneinfo, etc) may be performed on a phone number that has not responded YES to confirm.
 
-Because the optin action itself sends a text message to a recipient's handset, we only allow this action to be performed once. Additional requests would be considered recurring.
+Because the optin action itself sends a text message to a recipient's handset, we only allow this action to be performed once. Additional requests would be considered recurring and are thus denied.
 
 
 ####Request Parameters
