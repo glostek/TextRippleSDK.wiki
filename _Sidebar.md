@@ -9,5 +9,6 @@
         * [[ticketinfo()|_ticketinfo]]  
         * [[optout()|_optout]] 
         * [[ipush()|_ipush]] 
+        * [[clubinfo()|_clubinfo]] 
         * [[members()|_members]]  
         * [[phoneinfo()|_phoneinfo]]  
