@@ -21,7 +21,7 @@ The setincentive action defines the initial text message your customers will rec
 ####Example Request
 We don't recommend using GET requests, but this is what it would look like.
 
-    https://cid:sec@gateway.textripple.com/api-v3/?act=setmessage&key=mykeyword&txt=Thank+you+for+contacting+ACME+services.+Call+us+at+8885551212+or+email+us at+info@acmeservices.com.
+    https://cid:sec@gateway.textripple.com/api-v3/?act=setmessage&key=mykeyword&txt=Thank+you+for+contacting+ACME+services.+Call+us+at+8885551212+or+email+us+at+info@acmeservices.com.
 
 ####Response
 The response is returned as JSON string.
