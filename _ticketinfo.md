@@ -1,7 +1,7 @@
 #ticketinfo()
 
 ####Details
-The ticketinfo action allows you to retrieve information about a text message you have sent. The send action returns a ticket id when a text message is successfully sent. This ticket id can then be used as a receipt to lookup the status of the message.
+The ticketinfo action allows you to retrieve information about a text message you have successfully queued. The send action returns a ticket id when a text message is accepted. This ticket id can then be used as a receipt to lookup the status of the message after it has been processed by the wireless providers.
 
 
 ####Request Parameters
