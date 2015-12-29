@@ -15,3 +15,7 @@
         * [[keywordavailability()|_keywordavailability]]  
         * [[reservekey()|_reservekey]]  
         * [[removekey()|_removekey]]  
+        * [[getincentive()|_getincentive]]  
+        * [[setincentive()|_setincentive]]  
+        * [[getmessage()|_getmessage]]  
+        * [[setmessage()|_setmessage]]  
