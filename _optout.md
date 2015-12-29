@@ -30,5 +30,5 @@ The response is returned as JSON string.
         "status":"success",
         "code":"200",
         "description":"Ok",
-        "details":"8885550001 has been removed from the internal text club."
+        "details":"8885550001 has been removed from the [mykeyword] text club."
     }
