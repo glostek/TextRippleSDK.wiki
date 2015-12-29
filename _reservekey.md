@@ -3,6 +3,8 @@
 ####Details
 The reservekey action adds an available keyword to your account. Please be advised that additional keywords may increase your monthly bill.
 
+*This action is not available by default. Please contact service@textripple.com to inquire.
+
 
 ####Request Parameters
 
