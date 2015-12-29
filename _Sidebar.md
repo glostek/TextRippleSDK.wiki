@@ -6,6 +6,7 @@
     * [[Requests|_Requests]]
         * [[optin()|_optin]]
         * [[send()|_send]]  
+        * [[ticketinfo()|_ticketinfo]]  
         * [[optout()|_optout]] 
         * [[ipush()|_ipush]] 
         * [[members()|_members]]  
