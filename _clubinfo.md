@@ -3,13 +3,13 @@
 ####Details
 The clubinfo action returns summary information about your keyword (text club). The statuses are interpreted as follows:
 
-unconfirmed = Members who received the optin message but have not responded YES.
+*unconfirmed* = Members who received the optin message but have not responded YES.
 
-confirmed = Members who have given permission to receive recurring messages. Additional operations can be performed on these numbers.
+*confirmed* = Members who have given permission to receive recurring messages. Additional operations can be performed on these numbers.
 
-blocked = Members whose phone numbers are blocked by their wireless provider from receiving text messages from short codes.
+*blocked* = Members whose phone numbers are blocked by their wireless provider from receiving text messages from short codes.
 
-optedout = Members who have chosen to deny further receiving any recurring messages. These members may rejoin the text club, but only by opting in through their handset.
+*optedout* = Members who have chosen to deny further receiving any recurring messages. These members may rejoin the text club, but only by opting in through their handset.
 
 
 ####Request Parameters
