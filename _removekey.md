@@ -3,6 +3,8 @@
 ####Details
 The removekey action removes a keyword from your account and archives its opt-ins.
 
+*This action is not available by default. Please contact service@textripple.com to inquire.
+
 
 ####Request Parameters
 
