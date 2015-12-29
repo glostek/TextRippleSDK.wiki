@@ -3,6 +3,8 @@
 ####Details
 The setincentive action defines the initial text message your customers will receive when opting in to your text club. The opt-in incentive text message should contain an offer to attract enrollment.
 
+*This action is not available by default. Please contact service@textripple.com to inquire.
+
 
 ####Request Parameters
 
