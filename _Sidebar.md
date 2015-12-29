@@ -6,5 +6,6 @@
     * [[Requests|_Requests]]
         * [[optin()|_optin]]   
         * [[optout()|_optout]] 
+        * [[ipush()|_ipush]] 
         * [[members()|_members]]  
         * [[phoneinfo()|_phoneinfo]]  
