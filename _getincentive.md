@@ -1,7 +1,7 @@
 #getincentive()
 
 ####Details
-The getincentive action retrieves the initial text message your customers will when opting in to your text club.
+The getincentive action retrieves the initial text message your customers will receive when opting in to your text club.
 
 
 ####Request Parameters
