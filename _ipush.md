@@ -56,23 +56,15 @@ The ipush action allows you to assign certain datum to a phone number.
 
 #####country
     String [Optional]
-    Max length 2 character string. Must be valid country code.
+    Max length 2 character string. Must be valid country code.   
 
-#####lat - decimal(6,3)
+#####dob  
     String [Optional]
-    Max length 16 character string.
+    Valid date string using the YYYY-MM-DD format.    
 
-#####lng - decimal(6,3) 
-String [Optional]
-    Max length 16 character string.    
-
-#####dob - date - yyyy-mm-dd   
+#####anniversary
     String [Optional]
-    Max length 16 character string.    
-
-#####anniversary - date - yyyy-mm-dd
-    String [Optional]
-    Max length 16 character string.
+    Valid date string using the YYYY-MM-DD format. 
 
 
 ####Example Request
