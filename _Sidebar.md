@@ -13,3 +13,5 @@
         * [[members()|_members]]  
         * [[phoneinfo()|_phoneinfo]]  
         * [[keywordavailability()|_keywordavailability]]  
+        * [[reservekey()|_reservekey]]  
+        * [[removekey()|_removekey]]  
