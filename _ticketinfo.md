@@ -1,7 +1,7 @@
 #ticketinfo()
 
 ####Details
-The send action delivers a text message to a recipient's handset.
+The ticketinfo action allows you to retrieve information about a text message you have sent. The send action returns a ticket id when a text message is successfully sent. This ticket id can then be used as a receipt to lookup the status of the message.
 
 
 ####Request Parameters
