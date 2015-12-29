@@ -12,3 +12,4 @@
         * [[clubinfo()|_clubinfo]] 
         * [[members()|_members]]  
         * [[phoneinfo()|_phoneinfo]]  
+        * [[keywordavailability()|_keywordavailability]]  
