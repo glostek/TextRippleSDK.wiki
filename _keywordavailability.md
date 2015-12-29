@@ -3,6 +3,8 @@
 ####Details
 The keywordavailability action checks if a keyword is available.
 
+*This action is not available to all accounts. Please contact service@textripple.com to inquire.
+
 
 ####Request Parameters
 
