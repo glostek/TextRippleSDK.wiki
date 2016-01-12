@@ -1,4 +1,17 @@
 #Requests
 
+* [[optin()|_optin]]
+* [[send()|_send]]
+* [[ticketinfo()|_ticketinfo]]
+* [[optout()|_optout]]
+* [[ipush()|_ipush]]
+* [[clubinfo()|_clubinfo]]
 * [[members()|_members]]
 * [[phoneinfo()|_phoneinfo]]
+* [[keywordavailability()|_keywordavailability]]
+* [[reservekey()|_reservekey]]
+* [[removekey()|_removekey]]
+* [[getincentive()|_getincentive]]
+* [[setincentive()|_setincentive]]
+* [[getmessage()|_getmessage]]
+* [[setmessage()|_setmessage]]
