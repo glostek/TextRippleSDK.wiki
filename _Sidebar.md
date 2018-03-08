@@ -1,4 +1,5 @@
-    * [[Definition and Rules|_Definitions and Rules]]    
+    
+* [[Definition and Rules|_Definitions and Rules]]    
     * [[Getting Started|_Getting-Started]]
     * [[How To Use|_How-To-Use]]
     * [[Authentication and URL|_Authentication]]  
