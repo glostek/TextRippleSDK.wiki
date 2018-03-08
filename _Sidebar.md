@@ -1,6 +1,7 @@
 * __[[Definition and Rules|_Definitions and Rules]]__  
 * __[[Getting Started|_Getting-Started]]__  
 * __[[How To Use|_How-To-Use]]__
+    * [[How To Use|_How-To-Use]]
     * [[Authentication and URL|_Authentication]]  
     * [[Responses|_Responses]]  
     * [[Requests|_Requests]]
