@@ -1,0 +1,1 @@
+![Text Ripple - Advanced Text Messaging Platform](http://textripple.com/wp-content/uploads/2020/01/logo.png)
