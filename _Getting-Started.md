@@ -1,4 +1,4 @@
-#Getting Started
+# #Getting Started
 
 Before you can start using the Text Ripple API or SDK you must first create an account. Please visit our website at <https://www.textripple.com/enroll> to enroll. Please note that we do not offer any free accounts or test accounts for developers at this time.
 
