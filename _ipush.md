@@ -83,10 +83,10 @@ We don't recommend using GET requests, but this is what it would look like.
 The response is returned as JSON string.
 
 
-`{`
-    `"status": "success",`
-    `"code": "200",`
-    `"description": "Ok",`
-    `"details": "‪(XXX) XXX-XXXX‬ info was updated. And loyalty poitns was added to a new location created: Texas Local B",`
-    `"notification_sended": true`
-`}`
+`{
+    "status": "success",
+    "code": "200",
+    "description": "Ok",
+    "details": "‪(XXX) XXX-XXXX‬ info was updated. And loyalty poitns was added to a new location created: Texas Local B",
+    "notification_sended": true
+}`
