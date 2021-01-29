@@ -79,7 +79,7 @@ We don't recommend using GET requests, but this is what it would look like.
 
     https://cid:sec@gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&firstname=John&dob=1982-01-05&source=sprout&location_name=Texas%20Local%20B
 
-####Response
+#### Response
 The response is returned as JSON string.
 
 
