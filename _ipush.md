@@ -66,18 +66,27 @@ The ipush action allows you to assign certain datum to a phone number.
     String [Optional]
     Valid date string using the YYYY-MM-DD format. 
 
+##### source
+    String [Optional] [Recommended]
+    Valid name of an integration that is the source of the data. Example: biotrack, treez, cova, mjfreeway, leaflogix, korona, blaze, etc.
+
+##### location_name
+    String [Optional] [Recommended]
+    The name of the location where the data comes from.
 
 ####Example Request
 We don't recommend using GET requests, but this is what it would look like.
 
-    https://cid:sec@gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&firstname=John&dob=1982-01-05
+    https://cid:sec@gateway.textripple.com/api-v3/?act=ipush&key=mykeyword&phn=8885550001&firstname=John&dob=1982-01-05&source=sprout&location_name=Texas%20Local%20B
 
 ####Response
 The response is returned as JSON string.
 
-    {
-        "status":"success",
-        "code":"200",
-        "description":"Ok",
-        "details":"8885550001 info was updated."
-    }
+
+{
+    "status": "success",
+    "code": "200",
+    "description": "Ok",
+    "details": "‪(XXX) XXX-XXXX‬ info was updated. And loyalty poitns was added to a new location created: Texas Local B",
+    "notification_sended": true
+}
