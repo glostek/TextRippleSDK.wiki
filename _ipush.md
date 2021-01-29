@@ -1,68 +1,68 @@
-#ipush()
+# ipush()
 
-####Details
+#### Details
 The ipush action allows you to assign certain datum to a phone number.
 
 
-####Request Parameters
+#### Request Parameters
 
-#####act
+##### act
     String [Required]
     The action you are performing.
 
-#####key
+##### key
     String [Required]
     Your account keyword.
 
-#####phn
+##### phn
     String [Required]
     10 digit customer phone number.
 
-#####firstname
+##### firstname
     String [Optional]
     Max length 16 character string.
 
-#####lastname
+##### lastname
     String [Optional]
     Max length 21 character string.
 
-#####email
+##### email
     String [Optional]
     Max length 255 character string.
 
-#####gender
+##### gender
     String [Optional]
     Max length 1 character string. Must be either m or f.
 
-#####address
+##### address
     String [Optional]
     Max length 100 character string.
 
-#####city
+##### city
     String [Optional]
     Max length 100 character string.
 
-#####county
+##### county
     String [Optional]
     Max length 100 character string.
 
-#####state
+##### state
     String [Optional]
     Max length 2 character string. Must be valid US state or province.
 
-#####zipcode
+##### zipcode
     String [Optional]
     Max length 9 character string.
 
-#####country
+##### country
     String [Optional]
     Max length 2 character string. Must be valid country code.   
 
-#####dob  
+##### dob  
     String [Optional]
     Valid date string using the YYYY-MM-DD format.    
 
-#####anniversary
+##### anniversary
     String [Optional]
     Valid date string using the YYYY-MM-DD format. 
 
