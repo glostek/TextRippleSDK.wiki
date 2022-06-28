@@ -1,14 +1,24 @@
-# optin
+# Status general
+**Status general response server**   
+`{ "Status": "success", "Code": "200", "description": "Ok" }`   
+`{ "Status": "error", "Code": "400", "description": "Bad Request" }`   
+`{ "Status": "error", "Code": "401", "description": "Unauthorized" }`    
+`{ "Status": "error", "Code": "403", "description": "Forbidden" }`   
+`{ "Status": "error", "Code": "404", "description": "Not Found" }`   
+`{ "Status": "error", "Code": "405", "description": "Method Not Allowed" }`   
+`{ "Status": "error", "Code": "500", "description": "Internal Server Error" }`   
 
-**Status response server of the params act:** not act.  
+**Status response server of the params act:**    
 `{"status":"error","code":"400","description":"Bad Request","details":"No act was defined."}`   
 
-**Status response server of the params key:** not key.  
+**Status response server of the params key:**    
 `{ "status": "error", "code": "400", "description": "Bad Request", "details": "Missing argument: key" }`   
 
 **If keyword don't belongs to the client**    
 `{ "status": "error", "code": "401", "description": "Unauthorized", "details": "WeedmapsTest does not belong to your account." }`
 
+
+# optin
 **Status response server of the params phn:** not phn, empty, or bad format.  
 `{"status":"error","code":"401","description":"Unauthorized","details":"Missing argument: phone or email"}`   
 `{"status":"error","code":"400","description":"Bad Request","details":" is not a valid U.S. mobile number."}`   
@@ -67,27 +77,9 @@
 **If optin is succefull**    
 `{ "status": "error", "code": "200", "description": "success", "details": "3233465987 was added to the keyword LoriTest", "ticket": "" }`    
 
-**Status general response server**   
-`{ "Status": "success", "Code": "200", "description": "Ok" }`   
-`{ "Status": "error", "Code": "400", "description": "Bad Request" }`   
-`{ "Status": "error", "Code": "401", "description": "Unauthorized" }`    
-`{ "Status": "error", "Code": "403", "description": "Forbidden" }`   
-`{ "Status": "error", "Code": "404", "description": "Not Found" }`   
-`{ "Status": "error", "Code": "405", "description": "Method Not Allowed" }`   
-`{ "Status": "error", "Code": "500", "description": "Internal Server Error" }`   
-
-
 ***
 
 # ipush
-**Status response server of the params act:** not act.  
-`{"status":"error","code":"400","description":"Bad Request","details":"No act was defined."}`   
-
-**Status response server of the params key:** not key.  
-`{ "status": "error", "code": "400", "description": "Bad Request", "details": "Missing argument: key" }`   
-
-**If keyword don't belongs to the client**    
-`{ "status": "error", "code": "401", "description": "Unauthorized", "details": "WeedmapsTest does not belong to your account." }`
 
 **Status response server of the params phn:** not phn, empty, or bad format.  
 `{"status":"error","code":"401","description":"Unauthorized","details":"Missing argument: phone or email"}`   
@@ -105,14 +97,25 @@
 **If signature don't send**    
 `{ "status": "error", "code": "401", "description": "image_decode_fail", "details": "Image decode fail, try to encode again and make sure arg signature structure data is like: data:image/png;base64,asdfasdfasdf" }`
 
-**Status general response server**   
-`{ "Status": "success", "Code": "200", "description": "Ok" }`   
-`{ "Status": "error", "Code": "400", "description": "Bad Request" }`   
-`{ "Status": "error", "Code": "401", "description": "Unauthorized" }`    
-`{ "Status": "error", "Code": "403", "description": "Forbidden" }`   
-`{ "Status": "error", "Code": "404", "description": "Not Found" }`   
-`{ "Status": "error", "Code": "405", "description": "Method Not Allowed" }`   
-`{ "Status": "error", "Code": "500", "description": "Internal Server Error" }`   
+**If optin is succefull**    
+extra paramenter CstmFldsStatus (Custom fields: count:xvalue; updted: xvalue; valid: xvalue), pos_idStatus, treezResponse    
+`{ "status": "success", "code": "400", "description": "Bad Request", "details": "3189739014 info cannot be updated. CstmFldsStatus pos_idStatus treezResponse" }`    
+`{ "status": "success", "code": "400", "description": "Bad Request", "details": "3189739014 info cannot be updated. CstmFldsStatus pos_idStatus treezResponse And loyalty poitns was added to a new location created: friendly_name" }`    
+`{ "status": "success", "code": "400", "description": "Bad Request", "details": "3189739014 info cannot be updated. CstmFldsStatus pos_idStatus treezResponse And loyalty poitns was updated on the location: friendly_name" }`    
+`{ "status": "success", "code": "200", "description": "Ok", "details": "3189739014 info was updated. CstmFldsStatus pos_idStatus treezResponse" }`    
+`{ "status": "success", "code": "200", "description": "Ok", "details": "3189739014 info was updated. CstmFldsStatus pos_idStatus treezResponse And loyalty poitns was added to a new location created: friendly_name" }`    
+`{ "status": "success", "code": "200", "description": "Ok", "details": "3189739014 info was updated. CstmFldsStatus pos_idStatus treezResponse And loyalty poitns was updated on the location: friendly_name" }`    
 
+***
 # getOptinStatus
-Test
+**Optin does not exist**     
+`{"status":"error","code":"200","description":"Ok","details":"Optin does not exist in the database"}`   
+
+**opted out? opted out numbers and included blocked phn for liberty accounts**     
+`{ "status": "error", "code": "401", "description": "Unauthorized", "details": "3189739014 has opted out of LoriTest and can only rejoin using their handset." }`    
+
+**if Already enrolled and status is Unconfirmed**    
+`{ "status": "error", "code": "401", "description": "Unauthorized", "details": "3233465987 is pending reply for the LoriTest text club." }`    
+
+**if Already enrolled and status is 1**    
+`{ "status": "error", "code": "401", "description": "Unauthorized", "details": "3233465987 is already a member of the LoriTest text club." }`    
