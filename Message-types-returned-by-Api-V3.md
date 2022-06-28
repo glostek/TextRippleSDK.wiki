@@ -23,10 +23,49 @@
 **If email already exists in our system.**    
 `{ "status": "error", "code": "401", "description": "Unauthorized", "details": "dbermudez@weedmaps.com already exists in our system. Please enter a different email address." }`    
 
-checking if the parameters status is correctly received
+**if the parameters status is correctly received**    
+`{ "status": "error", "code": "400", "description": "Bad Request", "details": "The status parameter has no recognizable value. You can only use [true or false or 1 or 0]", "parameter received": "58" }`   
 
+**if Already enrolled and status is Unconfirmed**    
+`{ "status": "error", "code": "401", "description": "Unauthorized", "details": "3233465987 is pending reply for the LoriTest text club." }`    
+**if Already enrolled and status is Unconfirmed in this case we have to reruns the standard message**    
+`{ "status": "error", "code": "401", "description": "Unauthorized", "details": "3233465987 is pending reply for the LoriTest text club. but the message notifications are disabled" }`    
 
+**if Already enrolled and status 5 or 0 enrolled but with padlock, We have a new business rule. When a contact do optin again from kiosk or widget, we need to reactive this number**    
+`{ "status": "error", "code": "401", "description": "padlocked", "details": "3233465987 is already enrolled but the customer don’t want to receive messages (padlock in CRM). Is enrolled with the keyword LoriTest" }`    
 
+**if Already enrolled and status is 1**    
+`{ "status": "error", "code": "401", "description": "Unauthorized", "details": "3233465987 is already a member of the LoriTest text club." }`    
+**if Already enrolled and status is 1, in this case we have to reruns the standard message**    
+`{ "status": "error", "code": "401", "description": "Unauthorized", "details": "3233465987 is already a member of the LoriTest text club. The message notifications are disabled" }`    
+
+**if the contact are optin, padlocked and optin_status 1 we going to remove the padlock from CRM and query status is error**    
+`{ "status": "error", "code": "500", "description": "Internal Server Error", "details": "The contact can not be activated. Please contact support" }`    
+**if the contact are optin, padlocked and optin_status 1 we going to remove the padlock from CRM**    
+`{ "status": "error", "code": "200", "description": "Ok", "details": "The contact with identifier 3233465987 has been activated in LoriTest textclub and the padlock has been removed from the CRM" }`    
+**if the contact are optin, padlocked and optin_status 1 we going to remove the padlock from CRM, and sms not send**    
+`{ "status": "error", "code": "200", "description": "Ok", "details": "The contact with identifier 3233465987 has been activated in LoriTest textclub and the padlock has been removed from the CRM. but the sms notifications are disabled" }`    
+
+**If optin query Procedure Result error**
+`{ "status": "error", "code": "401", "description": "optin_fail", "details": "the optin process has failed with code OPRF001" }`    
+
+**If optin is succefull but the sms notifications are disabled**
+`{ "status": "error", "code": "200", "description": "success", "details": "3233465987 was added to the keyword LoriTest but the sms notifications are disabled", "ticket": "" }`    
+
+**If optin is succefull but the message can't be sent**
+`{ "status": "error", "code": "200", "description": "success", "details": "3233465987 was added to the keyword LoriTest but the message can't be sent", "ticket": "" }`    
+
+**If optin is succefull but optin status is blocked**
+`{ "status": "error", "code": "200", "description": "success", "details": "3233465987 was added to the keyword LoriTest but the customer dont want to receive messages so it's blocked", "ticket": "" }`    
+
+**If optin is succefull but waiting confirmation**
+`{ "status": "error", "code": "200", "description": "success", "details": "3233465987 was added to the keyword LoriTest and is waiting confirmation.", "ticket": "" }`    
+
+**If optin is succefull but opted Out**
+`{ "status": "error", "code": "200", "description": "success", "details": "3233465987 was added again to the keyword LoriTest", "ticket": "" }`    
+
+**If optin is succefull**    
+`{ "status": "error", "code": "200", "description": "success", "details": "3233465987 was added to the keyword LoriTest", "ticket": "" }`    
 
 **Status general response server**   
 `{ "Status": "success", "Code": "200", "description": "Ok" }`   
