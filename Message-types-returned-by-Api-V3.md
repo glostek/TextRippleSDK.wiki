@@ -76,7 +76,43 @@
 `{ "Status": "error", "Code": "405", "description": "Method Not Allowed" }`   
 `{ "Status": "error", "Code": "500", "description": "Internal Server Error" }`   
 
+
+***
+
 # ipush
-Test
+**Status response server of the params act:** not act.  
+`{"status":"error","code":"400","description":"Bad Request","details":"No act was defined."}`   
+
+**Status response server of the params key:** not key.  
+`{ "status": "error", "code": "400", "description": "Bad Request", "details": "Missing argument: key" }`   
+
+**If keyword don't belongs to the client**    
+`{ "status": "error", "code": "401", "description": "Unauthorized", "details": "WeedmapsTest does not belong to your account." }`
+
+**Status response server of the params phn:** not phn, empty, or bad format.  
+`{"status":"error","code":"401","description":"Unauthorized","details":"Missing argument: phone or email"}`   
+`{"status":"error","code":"400","description":"Bad Request","details":" is not a valid U.S. mobile number."}`   
+`{"status":"error","code":"400","description":"Bad Request","details":" does not have a valid email format."}`
+`{"status":"error","code":"400","description":"invalid_phone","details":" is currently in use by another user. You cannot bind a new phone."}`   
+
+**Status response server of the params email:**    
+`{"status":"error","code":"400","description":"invalid_phone","details":"dbermudez@weedmaps.com is currently in use by another user. You cannot bind a new phone."}`
+`{"status":"error","code":"400","description":"invalid_email","details":"The dbermudez@weedmaps.com  does not have a valid email format."}`
+`{"status":"error","code":"400","description":"invalid_phone","details":"3233465987 is not a valid U.S. mobile number."}`
+`{"status":"error","code":"400","description":"invalid_phone","details":"3233465987 is not a valid U.S. mobile number. dbermudez@weedmaps.com is currently in use by another user. You cannot bind a new phone."}`
+`{"status":"error","code":"400","description":"invalid_phone","details":"3233465987 is not a valid U.S. mobile number. dbermudez@weedmaps.com does not have a valid email format."}`
+
+**If signature don't send**    
+`{ "status": "error", "code": "401", "description": "image_decode_fail", "details": "Image decode fail, try to encode again and make sure arg signature structure data is like: data:image/png;base64,asdfasdfasdf" }`
+
+**Status general response server**   
+`{ "Status": "success", "Code": "200", "description": "Ok" }`   
+`{ "Status": "error", "Code": "400", "description": "Bad Request" }`   
+`{ "Status": "error", "Code": "401", "description": "Unauthorized" }`    
+`{ "Status": "error", "Code": "403", "description": "Forbidden" }`   
+`{ "Status": "error", "Code": "404", "description": "Not Found" }`   
+`{ "Status": "error", "Code": "405", "description": "Method Not Allowed" }`   
+`{ "Status": "error", "Code": "500", "description": "Internal Server Error" }`   
+
 # getOptinStatus
 Test
